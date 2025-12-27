@@ -1,0 +1,17 @@
+# Python internals
+__pycache__/
+*.pyc
+
+# Virtual Environment (Important: Do not upload this!)
+venv/
+env/
+
+# Mac OS junk
+.DS_Store
+
+# Streamlit secrets (if we add them later)
+.streamlit/secrets.toml
+
+# Local data (Optional: Un-comment if you don't want to share your Excel files)
+# data/
+# *.xlsx
