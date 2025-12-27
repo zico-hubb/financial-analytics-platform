@@ -2,7 +2,7 @@
 
 A robust, modular web application built with **Python** and **Streamlit** that acts as a bridge between raw financial data and strategic decision-making. This platform democratizes high-level quantitative finance by combining powerful calculation engines with educational context and automated insights.
 
-## 🚀 Overview
+##  Overview
 
 This platform replaces error-prone, static Excel models with interactive Python algorithms. It separates **Logic** (math), **Content** (education), and **UI** (visualization) to provide a scalable architecture for financial analysis.
 
